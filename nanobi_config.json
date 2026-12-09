@@ -1,0 +1,13 @@
+{
+  "theme": "Midnight",
+  "accent": "",
+  "font_size": 10,
+  "check_updates": true,
+  "update_url": "",
+  "last_update_prompt": "",
+  "wifi_auto_scan": true,
+  "neutrino_id": "",
+  "neutrino_key": "",
+  "zenmap_path": "",
+  "geometry": "1342x660+12+29"
+}
