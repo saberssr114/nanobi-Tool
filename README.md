@@ -1,5 +1,8 @@
 # nanobi-scan
 
+<img width="512" height="512" alt="nanobi_icon_512" src="https://github.com/user-attachments/assets/91da7de0-1e3b-4253-a75b-22ad6e6445ea" />
+
+
 A pure black / white, all-in-one Windows security workspace: **Nmap scanning**,
 **live public-IP / VPN intelligence**, **consent-based link intelligence**, a
 **network reconnaissance toolbox**, a **hash ID + hashcat command guide**,
@@ -9,6 +12,9 @@ text is white on black; the logo artwork is strictly black and white, with colou
 used only in the Wi-Fi results table.
 
 > Use only on systems and networks you own or are authorised to test.
+
+<img width="800" height="500" alt="nanobi_splash" src="https://github.com/user-attachments/assets/5f7f6002-2315-41f2-b5d5-d1e6dc53cff0" />
+
 
 ## Quick start (installer)
 
