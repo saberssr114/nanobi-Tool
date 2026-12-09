@@ -1,7 +1,5 @@
 # nanobi-scan
 
-<img width="512" height="512" alt="nanobi_icon_512" src="https://github.com/user-attachments/assets/91da7de0-1e3b-4253-a75b-22ad6e6445ea" />
-
 
 A pure black / white, all-in-one Windows security workspace: **Nmap scanning**,
 **live public-IP / VPN intelligence**, **consent-based link intelligence**, a
